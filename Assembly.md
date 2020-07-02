@@ -2,7 +2,7 @@ The assembly process is very similar for most modules, so I will describe the ge
 
 ## What you will need
 
-For a detailed list and discussion of the components you will need, see the [components](components.md) page. Module-specific components may also be listed in the module's `README` file.
+For a detailed list and discussion of the components you will need, see the [components](Components) page. Module-specific components may also be listed in the module's `README` file.
 
 In addition to the components listed above, you will need a soldering iron and some solder. It may also be useful to have a multimeter to check your work and a solder wick to fix your mistakes.
 
@@ -26,7 +26,7 @@ If you open up the SVG file, you will see that there are separate layers for the
 
 If you print a stencil, make sure that it is **exactly** 5 inches tall. If it is not, that is an indication that the scale was messed up in the printing and so all the spaces between components won't match the PCB.
 
-See [Components](components.md#Faceplates) for more.
+See [Components](Components#Faceplates) for more.
 
 ### PCB
 

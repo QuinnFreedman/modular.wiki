@@ -1,5 +1,3 @@
-## Other resources
-
 There are surprisingly few resources about making your own Eurorack modules from scratch (as opposed to buying a DIY kit for a manufacturer) and even fewer of these involve Arduinos or other microprocessors.
 
 A few things that I did find useful when working on these modules:

@@ -1,0 +1,12 @@
+## Other resources
+
+There are surprisingly few resources about making your own Eurorack modules from scratch (as opposed to buying a DIY kit for a manufacturer) and even fewer of these involve Arduinos or other microprocessors.
+
+A few things that I did find useful when working on these modules:
+
+* **[Look Mum No Computer](https://www.youtube.com/lookmumnocomputer)**. Sam is a musician and creator who makes almost all his own modules for his synthesizer. Many of the schematics for these modules are available on [his website](https://www.lookmumnocomputer.com/projects) and others are available for purchase. His modules are **not** Eurorack (they are his own format which he calls Kosmo), but they are close enough that you could probably adapt them.
+* **[Mutable Instruments](https://mutable-instruments.net)** is a commercial Eurorack module manufacturer, but Émilie Gillet makes all the code and hardware for their modules open source. These sources are not necessarily intended to be readable, but the modules are super high quality and having any open source references to go on is a huge help.
+* **[Music Thing Modular](https://musicthing.co.uk/)** is another module manufacturer that open-sources all their modules. It's hard to understate how helpful it its to see the way real commercial modules are built to give yourself confidence that what you are doing is ok. My RNG module is also directly inspired by the MTM Turing Machine (in function, at least -- not in design).
+* **[Yusynth](https://yusynth.net/index_en.php)** seems to have a lot of amazing designs for oldschool 5U modules. The website is largely inscrutable to me, but some day I plan to try to decipher it and maybe translate some of the modules into Eurorack.
+* **[Otto's DIY](https://ottosdiy.com/)** makes the power adapters I use. They also have a few Arduino-based (and non-arduino) "recipes" although I haven't actually looked at them.
+* **[DU-INO](https://www.youtube.com/watch?v=4XBag8quOJ8)** is a Detroit Underground module that can be controlled by an Arduino. I haven't played with one but for someone who wants to start making modules with an Arduino without any soldering, it might be a good place to start.

@@ -30,10 +30,10 @@ This project is secondarily intended **to provide a resource for people who want
 
 ## What do I need?
 
-If you already have a Eurorack synth, you can get right to building. If not, you will need to buy or make a case, power supply, and audio output module. See the [peripherals](peripherals.md) page for more details. You will probably also want to buy some commercial modules -- at least in the beginning -- since this project won't have amassed enough module designs to make a full instrument for a little while. In the meantime, you can use the money you save from building your own modules to justify buying the really high-end filters and effects you want.
+If you already have a Eurorack synth, you can get right to building. If not, you will need to buy or make a case, power supply, and audio output module. See the [peripherals](Peripherals) page for more details. You will probably also want to buy some commercial modules -- at least in the beginning -- since this project won't have amassed enough module designs to make a full instrument for a little while. In the meantime, you can use the money you save from building your own modules to justify buying the really high-end filters and effects you want.
 
 ## Where do I start?
 
 Each folder in [this GitHub repo](https://github.com/QuinnFreedman/modular) represents a different module. Read the `README` file inside each one for more info about the module.
 
-Once you have picked a module you want to make, follow the generic [assembly instructions](assembly.md). Refer back to the module's `README` file for specific instructions for that module.
+Once you have picked a module you want to make, follow the generic [assembly instructions](Assembly). Refer back to the module's `README` file for specific instructions for that module.

@@ -46,9 +46,9 @@ For diodes, I use 2N3906-APCT-ND and 2N3904-APCT-ND because someone on the inter
 
 ### Headers
 
-Male/female post headers allow you to connect stacked circuit boards to eachother and to make removable sockets for Arduinos. Just buy a bunch and cut them down to size with wirecutters. E.g. from [here](https://www.amazon.com/gp/product/B01MQ48T2V).
+Male/female post headers allow you to connect stacked circuit boards to each other and to make removable sockets for Arduinos. Just buy a bunch and cut them down to size with wire cutters. E.g. from [here](https://www.amazon.com/gp/product/B01MQ48T2V).
 
-2x8 male headders (or 2x5 if you have the right ribbon cables) let you connect to the eurorack power supply. You could make these out of two rows of basic male headders but please please just buy some shrouded headers so no one accidentally plugs in your module the wrong way and fries everything. I don't build in any protection for that. You can get them e.g. form [here](https://www.amazon.com/uxcell-16-Pin-Straight-Shrouded-Connector/dp/B01N8XTFB5) (or anywhere).
+2x8 male headders (or 2x5 if you have the right ribbon cables) let you connect to the eurorack power supply. You could make these out of two rows of basic male headders but I highly recommend you just buy some shrouded headers so no one accidentally plugs in your module upside down and fries everything. I don't build in any protection for that. You can get them e.g. form [here](https://www.amazon.com/uxcell-16-Pin-Straight-Shrouded-Connector/dp/B01N8XTFB5) (or anywhere).
 
 
 ## Knobs, Potentiometers, and Rotary encoders
@@ -57,7 +57,7 @@ Male/female post headers allow you to connect stacked circuit boards to eachothe
 
 When you see a knob on a module, it's either a potentiometer or rotary encoder. Potentiometers are analog. They are essentially just a variable resistor. They are usually smooth/continuous and have a limited rotation range. They have 3 pins, plus sometimes two anchoring lugs. Potentiometers are used for most of the parameter adjustments on modules. Rotary encoders are digital. They don't encode a specific position but rather each change in rotation. They are usually stepped/"clicky" and often have a built-in push button. They have 5 pins if they have the push-button plus two anchoring lugs. Rotary encoders are usually used for menu navigation.
 
-In addition to their active power+data pins, both rotary encoders and potentiometers usually have two extra, thicker pins on their sides as well as a small tab on their face to help anchor them in place. Ideally these would be anchored into the PCB and faceplate, respectively, to reduce stress on the other solder joints. Adittionally, it is a good idea to ground the lugs. But, in DIY contexts it is often necessary to clip of these extra connectors.
+In addition to their active power+data pins, both rotary encoders and potentiometers usually have two extra, thicker pins on their sides as well as a small tab on their face to help anchor them in place. Ideally these would be anchored into the PCB and faceplate, respectively, to reduce stress on the other solder joints. Additionally, it is a good idea to ground the lugs. But, in DIY contexts it is often necessary to clip of these extra connectors.
 
 ###  Potentiometers
 
@@ -73,6 +73,8 @@ You can get kits of potentiometers of all different resistance values very cheap
 ### Knobs
 
 On their own, encoders and potentiometers are just bare metal rods so you will probably want to put some kind of knob cap on them. Some kits will come with matching knobs but you can find them anywhere online. **Just make sure that your knobs match your potentiometers.** Potentiometers (and rotary encoders) seem to come in three main flavors: (1) "knurled and split" shafts which are measured in terms of the number of teeth, usually 18 (18T), (2) D-shafts which are smooth round with one flat side, usually 1/4in or 6mm, or (3) Smooth shafts where the knob is attached with a screw (also usually 1/4in). You should be able to get most caps and most potentiometers in any flavor. I think D-shaft is a little more common in eurorack but my first potentiometers were knurled so I've stayed with that to be compatible.
+
+I have yet to find a affordable brand of 18T knobs that I really love, but when I do I'll link to them here.
 
 ## Jacks
 
@@ -113,6 +115,8 @@ For almost every module, you will need some substrate to solder the components i
 In a PCB, all the circuitry is printed on the board and you just need to solder the components in. You can upload a schematic file from this repository to any number of online PCB-printing services. [pcbway.com](https://www.pcbway.com/orderonline.aspx) is the cheapest option I have found so far. You can also etch them yourself if you're really ambitious.
 
 Using PCBs is a little more expensive (you might pay upwards of $20 for a print) but it is much less work and makes much cleaner modules than doing it by hand. Most websites seem to have special offers for first-time prints or very simple boards (which mine are) where you are basically only paying for shipping. Additionally, you usually get 5-10 boards for your $20-$30, so if you plan on making multiples or sharing with a friend it is a very good deal.
+
+I deliberately keep my PCBs to below 100mmx100mm when I can, which seems to be the cutoff for cheap printing for a lot of sights. For [pcbway](https://www.pcbway.com/orderonline.aspx) in particular, you can use all the default settings (just change the color) and get 5 boards for $5.
 
 ### Perfboard
 

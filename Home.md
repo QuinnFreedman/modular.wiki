@@ -14,9 +14,13 @@ Your modular synth can be a traditional keyboard-driven voice, or a generative i
 
 ***Eurorack*** is just a standard for modules. All these modules need to fit into a the same case, get their power from the same power supply, and output the same range of voltages so they don't fry eachother. There are many different form factors for modular synthesizers, but Eurorack is by far the most popular. Eurorack modules are about 5 inches tall, work off of 12 volt power, and output +/-10v signals. All the modules in this repository are designed for Eurorack but it shouldn't be too hard to adapt them to the standard of your choice.
 
-Here is a 5 minute video that explain modular better than I can:
+Here are some quick videos that explain modular better than I can:
 
-[![What is a modular synth?](https://img.youtube.com/vi/ex36kK8YpQo/0.jpg)](https://www.youtube.com/watch?v=ex36kK8YpQo)
+<!--https://img.youtube.com/vi/ex36kK8YpQo/0.jpg-->
+[<img alt="What is a modular synth?" src="https://yt-embed.herokuapp.com/embed?v=ex36kK8YpQo" align="left" width=500px/>](https://www.youtube.com/watch?v=ex36kK8YpQo)
+
+[<img alt="Modular synthesis explained" src="https://yt-embed.herokuapp.com/embed?v=cWslSTTkiFU" width=500px/>](https://www.youtube.com/watch?v=cWslSTTkiFU)
+
 
 ## What is the purpose of this project?
 

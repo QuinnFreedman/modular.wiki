@@ -74,7 +74,9 @@ You can get kits of potentiometers of all different resistance values very cheap
 
 On their own, encoders and potentiometers are just bare metal rods so you will probably want to put some kind of knob cap on them. Some kits will come with matching knobs but you can find them anywhere online. **Just make sure that your knobs match your potentiometers.** Potentiometers (and rotary encoders) seem to come in three main flavors: (1) "knurled and split" shafts which are measured in terms of the number of teeth, usually 18 (18T), (2) D-shafts which are smooth round with one flat side, usually 1/4in or 6mm, or (3) Smooth shafts where the knob is attached with a screw (also usually 1/4in). You should be able to get most caps and most potentiometers in any flavor. I think D-shaft is a little more common in eurorack but my first potentiometers were knurled so I've stayed with that to be compatible.
 
-I have yet to find a affordable brand of 18T knobs that I really love, but when I do I'll link to them here.
+[Modular Addict](https://modularaddict.com/parts/knobs) has some really nice looking knobs, but you have to buy them individually and they are relatively pricey. Personally, I'm currently using [these knobs](https://www.amazon.com/gp/product/B073BCR8T6) in my modules. They have a pretty cheep plasticy feel but I really like the design and colors, and they are dirt cheep.
+
+For tight spots, you can also buy [trim pots](https://modularaddict.com/parts/potentiometers-3/9mm-tall-trimmer-potentiometers) that are just skinny rods with no knob required.
 
 ## Jacks
 

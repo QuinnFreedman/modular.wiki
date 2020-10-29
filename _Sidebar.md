@@ -7,9 +7,10 @@
 
 ### Modules
 * [**Clock**](https://github.com/QuinnFreedman/modular/tree/master/Clock)
-* [**Simplex**](https://github.com/QuinnFreedman/modular/tree/master/Simplex)
-* [**RNG**](https://github.com/QuinnFreedman/modular/tree/master/RNG)
+* [**Envelope**](https://github.com/QuinnFreedman/modular/tree/master/Envelope)
 * [**Offset+Attenuvert**](https://github.com/QuinnFreedman/modular/tree/master/OffsetAtten/)
+* [**RNG**](https://github.com/QuinnFreedman/modular/tree/master/RNG)
+* [**Simplex**](https://github.com/QuinnFreedman/modular/tree/master/Simplex)
 
 ### Other
 * [**Other Resources**](https://github.com/QuinnFreedman/modular/wiki/Other-Resources)

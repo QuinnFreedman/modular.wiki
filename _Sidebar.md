@@ -8,6 +8,7 @@
 ### Modules
 * [**Clock**](https://github.com/QuinnFreedman/modular/tree/master/Clock)
 * [**Envelope**](https://github.com/QuinnFreedman/modular/tree/master/Envelope)
+* [**Mixer**](https://github.com/QuinnFreedman/modular/tree/master/Mixer/)
 * [**Offset+Attenuvert**](https://github.com/QuinnFreedman/modular/tree/master/OffsetAtten/)
 * [**RNG**](https://github.com/QuinnFreedman/modular/tree/master/RNG)
 * [**Simplex**](https://github.com/QuinnFreedman/modular/tree/master/Simplex)

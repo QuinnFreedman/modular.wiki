@@ -45,13 +45,11 @@ It's general recommend to start will the smallest pieces (i.e. resistors) and wo
 
 The one slight complication is that in my designs I sometimes put the legs of multiple components into a single hole. This means you have to do less soldering but you have to plan ahead a little bit so you don't solder that hole until both components are in. If you do, remove that solder with a wick or just heat it up enough to slide the other leg in.
 
-When you are soldering components
-
-I often use male/female post headers to attatch boards to eachother in a removeable way. When soldering these, it is best to assemble both sides together before soldering so that you can make sure they mine up. This will also help hold the headers in place. Similarly, when you solder on the headers that will hold the arduino, it is easiest to put the arduno in them and then solder them on as one unit.
+I often use stacking male/female headers to attach boards to each other in a removable way. When soldering these, it is best to assemble both sides together before soldering so that you can make sure they mine up. This will also help hold the headers in place. Similarly, when you solder on the headers that will hold the Arduino, it is easiest to put the Arduino in them and then solder them on as one unit.
 
 ### Checking for errors
 
-When I assemble my modules, I barely ever double check for errors because my designs are simple and my components are cheap. But, if you are paranoid about making a mistake in assembly and breaking your module, you can use a multimeter to check for shorts BEFORE plugging in the module for the first time.
+When I assemble my modules, I barely ever double check for errors because my designs are simple and my components are cheap. But, if you are paranoid about making a mistake in assembly and breaking your module, you can use a multimeter to check for shorts before plugging in the module for the first time.
 
 Set the meter to continuity or resistance mode and touch the probes to each combination of the power pins (ground and +5v, and -12v and +12v if they are present). None of these pins should be shorted to each other.
 

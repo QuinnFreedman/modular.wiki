@@ -24,7 +24,7 @@ There is an SVG image file in each module's directory in this repository, contai
 
 If you open up the SVG file, you will see that there are separate layers for the cut-out parts and the surface decoration. You can separate these layers if you want to use a cutting or etching service or add your own personal touch.
 
-If you print a stencil, make sure that it is **exactly** 5 inches tall. If it is not, that is an indication that the scale was messed up in the printing and so all the spaces between components won't match the PCB.
+If you print a stencil, make sure that it is 128.5mm (just over 5 inches) tall. If it is not, that is an indication that the scale was messed up in the printing and so all the spaces between components won't match the PCB.
 
 See [Components](Components#Faceplates) for more.
 

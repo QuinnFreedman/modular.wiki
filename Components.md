@@ -64,7 +64,7 @@ In addition to their active power+data pins, both rotary encoders and potentiome
 Potentiometers all have a resistance value like 10k or 50k. This is because they internally work like a pair of resistors and turning the knob changes the ratio between those resistors, but the total resistance stays equal to the printed value. For applications with Arduinos, like most of the projects here, the value really does not matter at all since the Arduino is just reading the ratio as a voltage divider. Too low of a value would just be wasting power while a very high value might get slightly less accurate readings. 10k seems to be the go-to value but they were sold out of 10k's when I bought mine so I got 50k's and they work just fine.
 
 You can get kits of potentiometers of all different resistance values very cheaply. However, most of these are a round, panel-mount design that won't fit into a eurorack PCB very well. If you want to use those, you'll just have to mount all your panel components in your faceplate and then connect them by wires to the PCB or perfboard. Square, PCB-mount potentiometers (like the ones used in most Eurorack modules) are harder to find and can be more expensive.
- **You can get them from [Modular Addict here](https://modularaddict.com/9mm-t18-vertical-potentiometers)**. 
+**You can get them from [Modular Addict here](https://modularaddict.com/9mm-t18-vertical-potentiometers)**. Any Alpha potentiometers should work as well, although they can be a bit more expensive.
  
 ### Rotary encoders
 
@@ -90,7 +90,7 @@ Aside from their form factor, their are two attributes of a jack that matters: n
 
 All Eurorack connections are mono (i.e. carry a single channel of data). You can use stereo or even multi-channel jacks if you want, it's just not necessary and might have a slightly less smooth feel when plugging in the jack.
 
-Normally, a mono jack would only have two pins -- a signal and a ground. A switched jack has an additional pin that does nothing when a plug is inserted but is connected to the signal pin when the jack is empty. On an input jack, this is usually used to short the signal to ground to reduce static or noise when the plug is removed. This is usually not necessary, but most mono jacks I could find actually are switched so my designs are assuming a 3-pin mono jack, even if the switch pin is never used.
+Normally, a mono jack would only have two pins -- a signal and a ground. A switched jack has an additional pin that does nothing when a plug is inserted but is connected to the signal pin when the jack is empty. On an input jack, this is usually used to short the signal to ground to reduce static or noise when the plug is removed. It also allows for "normalled" or default connections. This is usually not necessary, but most mono jacks I could find actually are switched so my designs are assuming a 3-pin mono jack, even if the switch pin is never used.
 
 In terms of specific jacks, I see a lot of modules using the PJ301BM or PJ301CM, but the flat pins on those jacks mean they couldn't fit in a perfboard design. So, I use the THONKICONN (PJ301M-12). You can buy them from [Thonk](https://www.thonk.co.uk/shop/3-5mm-jacks/) or [Reverb](https://reverb.com/item/16036916-thonk-50-pack-3-5mm-jack-sockets-thonkiconn-with-knurled-nuts). They are a little pricier than other jacks, but just get a bag of 50 of them for $30 and then never worry about it again.
 

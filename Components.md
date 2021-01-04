@@ -40,9 +40,9 @@ I highly recommend that you buy kits/sets of these with a bunch of different val
 
 For resistors, don't worry too much about the exact value. A value that's pretty close should be good enough in most circuits, especially if you change all the resistors uniformly.
 
-### Diodes
+### Transistors
 
-For diodes, I use 2N3906-APCT-ND and 2N3904-APCT-ND because someone on the internet said they were good and they're not too expensive, but use whatever you want. It probably doesn't matter.
+For transistors, I use 2N3906-APCT-ND and 2N3904-APCT-ND because someone on the internet said they were good and they're not too expensive, but use whatever you want. It probably doesn't matter.
 
 ### Headers
 

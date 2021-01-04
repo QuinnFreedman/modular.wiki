@@ -96,7 +96,7 @@ In terms of specific jacks, I see a lot of modules using the PJ301BM or PJ301CM,
 
 ## Switches
 
-There probably won't be a ton of switches in my projects but the ones I do have are the Taiway SPDT's from [Love My Switches](https://lovemyswitches.com/categories/switches/toggle-switches/spdt-toggle-switches.html) -- both the ON/ON's (two position) and the ON/OFF/ON's (three position). Just make sure you get "PCB mount" so they can go into a PCB or proto board.
+When I use switches in my projects, I use the Taiway Sub-Mini SPDT's from [Love My Switches](https://lovemyswitches.com/taiway-sub-mini-spdt-on-on-switch-pcb-mount-long-shaft/) -- both the ON/ON's (two position) and the ON/OFF/ON's (three position). Just make sure you get "PCB mount" so they can go into a PCB or proto board. Any other breadboard-friendly switch should work fine (Like [this one from Adafruit](https://www.adafruit.com/product/805)), just make sure to cut the correspondingly shaped hole in the faceplate.
 
 ## IC chips
 

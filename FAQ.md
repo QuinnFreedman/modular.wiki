@@ -23,3 +23,10 @@ In order to make a good handful of the modules I have posted here, I think it's 
 The most basic case and power supply will cost you another $150-$200. If it's not included in your case, you will also need at least $150 for an audio output module.
 
 That leaves around $250 for buying commercial modules to supplement the ones that you can DIY. For a lot of manufacturers, that's not enough to buy even a single module. But, if you are willing to buy DIY kits and look for deals on used modules, that might be enough to buy two or 3 modules. I recommend an oscillator, filter, and a VCA, or maybe a effect like reverb/delay (at least until I get around to making my own versions of those modules).
+
+## Why don't you list the power consumption of your modules? (Or, what do I do when my PSU runs out of power?)
+
+There are a few reasons.
+1. Power consumption changes with the resistor values you use (in some cases). Often, the exact resistor value doesn't matter and I want to encourage you to use what you have, but that will change the power characteristics. Plus, I'm always fine tuning modules and it would be one more thing to update each time I make a change.
+2. All of my Arduino-based modules get power by connecting the Eurorack 5v rail directly to the Arduino's `5v` pin. But, if 5v power was an issue for you, you could instead run power from the +12v rail to the Ardiono's `Vin` pin to use the Arduino's internal regulator to power the module instead. (Just use a 10-pin ribbon connector, leaving the top 3 power pins unconnected. Then, solder an extra jumper wire going from the (new) top pin to the Arduino's pin -- [see diagram](https://division-6.com/media/Eurorack-Power-Pinouts.png)). Many PSUs can supply a lot more current at +12v, since that's what most modules use the most of.
+3. My mutimeter doesn't actually have a current measuring mode, and calculating it on paper sounds tedious.

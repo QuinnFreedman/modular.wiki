@@ -14,6 +14,8 @@ The cost varies between modules but I try hard to make them all in $15-$20 range
 * **<$5 : IC chips.** An average module has 1-3 extra chips (mostly DACs and Amps). These can be $0.5-$2/each.
 * **Basically free : LEDs, resistors, capacitors.** If you buys these in kits, the price per component is only a few cents.
 
+I don't count the faceplates in the cost because they can vary so wildly. Getting them custom machined and anodized from aluminum is quite expensive, but you can 3D-print them or drill them out by hand for free.
+
 ## Ok but how much do I *actually* need to spend to get started right now?
 
 I work hard to make Eurorack as accessible as possible but it's never going to be free. If you have no existing Eurorack hardware at all, I wouldn't recommend getting started in unless you're willing to put down at least $600 on a synth.

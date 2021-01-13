@@ -17,7 +17,7 @@ If you want to buy a case, here are some ideas:
 ## Power Supplies
 
 Modules need power. Some cases come with power supplies built in while others require you to buy dedicated power modules. I personally use TipTop's Micro Zeus, which is an example of such a module. It's never let me down, but it does take up some precious rack space and the ribbon-style flying bus is a little messy.
-If you want to build your own power supply, it is possible. [Look Mum No Computer has a video](https://www.youtube.com/watch?v=4T6J-K8_yk4) explaining how to do it and it looks pretty easy. Proceed with caution, though, since the power supply is the one thing all your modules depend on. If you make a mistake building it you could risk frying all your expensive modules.
+If you want to build your own power supply, it is possible. [Look Mum No Computer has a video](https://www.youtube.com/watch?v=4T6J-K8_yk4) explaining how to do it and it looks pretty easy. [Frequency Central](https://frequencycentral.co.uk/product/fc-power/) also has a relatively inexpensive kit. Proceed with caution, though, since the power supply is the one thing all your modules depend on. If you make a mistake building it you could risk frying all your expensive modules.
 
 ## Input / Output
 

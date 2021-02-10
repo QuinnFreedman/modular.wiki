@@ -10,3 +10,4 @@ A few things that I did find useful when working on these modules:
 * **[Otto's DIY](https://ottosdiy.com/)** makes the power adapters I use for development. They also have a few Arduino-based (and non-arduino) "recipes" although I haven't actually looked at them.
 * **[DU-INO](https://www.youtube.com/watch?v=4XBag8quOJ8)** is a Detroit Underground module that can be controlled by an Arduino. I haven't played with one but for someone who wants to start making modules with an Arduino without any soldering, it might be a good place to start.
 * **[Cascadence](https://github.com/cctvfm/cascadence)** is an Arduino-compatable multi-function programmable Eurorack module. It is open source but discontinued and very poorly documented.
+* **[r/modular](https://www.reddit.com/r/modular/) and [r/synthdiy](https://www.reddit.com/r/synthdiy/) for help with DIY assembly problems and other information. 

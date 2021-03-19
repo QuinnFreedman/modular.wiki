@@ -39,13 +39,13 @@ If you don't want to print PCBs, you can use perfboard. All the other instructio
 
 ### Assembly
 
-There is no special trick to this. Put each component into the PCB in the location indicated by the silkscreen on the PCB and the schematic diagram, and then solder them in from the back.
+There is no special trick to this. Put each component into the PCB in the location indicated by the silkscreen or the schematic diagram, and then solder them in from the back.
 
 It's general recommend to start will the smallest pieces (i.e. resistors) and work up to the tallest components (like potentiometers). This makes it easier to lay the board flat on its back for soldering.
 
 The one slight complication is that in my designs I sometimes put the legs of multiple components into a single hole. This means you have to do less soldering but you have to plan ahead a little bit so you don't solder that hole until both components are in. If you do, remove that solder with a wick or just heat it up enough to slide the other leg in.
 
-I often use stacking male/female headers to attach boards to each other in a removable way. When soldering these, it is best to assemble both sides together before soldering so that you can make sure they mine up. This will also help hold the headers in place. Similarly, when you solder on the headers that will hold the Arduino, it is easiest to put the Arduino in them and then solder them on as one unit.
+I often use single row male/female headers to attach boards to each other in a removable way. When soldering these, it is best to assemble both sides together before soldering so that you can make sure they line up. This will also help hold the headers in place. Similarly, when you solder on the headers that will hold the Arduino, it is easiest to put the Arduino in them and then solder them on as one unit.
 
 ### Checking for errors
 
@@ -53,7 +53,7 @@ When I assemble my modules, I barely ever double check for errors because my des
 
 Set the meter to continuity or resistance mode and touch the probes to each combination of the power pins (ground and +5v, and -12v and +12v if they are present). None of these pins should be shorted to each other.
 
-Also, none of the audio/CV inputs/outputs should be shorted directly to ground when a cable is plugged in (although some of them may be connected to ground through a resistor). Plug in a cable to each jack and check for shorts between the shank of the cable (aka the collar or ring -- the non-tip part) and the tip, or between the shank and the power pins.
+Also, none of the audio/CV inputs/outputs should be shorted directly to ground when a cable is plugged in (although some of them may be connected to ground through a resistor). Plug in a cable to each jack and check for shorts between the shank of the cable (aka the collar or ring -- the non-tip part) and the tip, or between the tip and the power pins.
 
 If you really want to be thorough, you can look in the code for each module, in the main file (called the name of the module). In the `setup` function, each Arduino pin that has its mode set to `OUTPUT` should **not** be shorted to ground. Many of the pins marked `INPUT` *will* be tied to ground or power.
 

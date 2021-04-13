@@ -50,6 +50,9 @@ Male/female post headers allow you to connect stacked circuit boards to each oth
 
 2x8 male headders (or 2x5 if you have the right ribbon cables) let you connect to the eurorack power supply. You could make these out of two rows of basic male headders but I highly recommend you just buy some shrouded headers so no one accidentally plugs in your module upside down and fries everything. I don't build in any protection for that. You can get them e.g. form [here](https://www.amazon.com/uxcell-16-Pin-Straight-Shrouded-Connector/dp/B01N8XTFB5) (or anywhere).
 
+## Buttons
+
+I use MCIGICM 8mm momentary switches like [these](https://www.amazon.com/gp/product/B07XXLHLT6) for most buttons and PB11 8mm Momentary push button like [this](https://www.ebay.com/itm/5Pcs-Round-PB11-Momentary-8mm-Push-Button-Switch-With-Led-Light-SPST/184339359243) for illuminated ones. But, buttons seem to be a little less standardized and harder to find than other components so I make all my PCBs with holes to attach panel-mount buttons with wires instead of using PCB-mount ones.
 
 ## Knobs, Potentiometers, and Rotary encoders
 

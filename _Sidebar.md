@@ -8,6 +8,7 @@
 ### Modules
 * [**Clock**](https://github.com/QuinnFreedman/modular/tree/master/Clock)
 * [**Envelope**](https://github.com/QuinnFreedman/modular/tree/master/Envelope)
+* [**LFO**](https://github.com/QuinnFreedman/modular/tree/master/Simplex#lfo-mode)
 * [**Mixer**](https://github.com/QuinnFreedman/modular/tree/master/Mixer/)
 * [**Offset+Attenuvert**](https://github.com/QuinnFreedman/modular/tree/master/OffsetAtten/)
 * [**RNG**](https://github.com/QuinnFreedman/modular/tree/master/RNG)

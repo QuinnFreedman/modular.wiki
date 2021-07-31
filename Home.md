@@ -16,10 +16,15 @@ Your modular synth can be a traditional keyboard-driven voice, or a generative i
 
 Here are some quick videos that explain modular better than I can:
 
-<!--https://img.youtube.com/vi/ex36kK8YpQo/0.jpg-->
-[<img alt="What is a modular synth?" src="https://yt-embed.herokuapp.com/embed?v=ex36kK8YpQo" align="left" width=430px/>](https://www.youtube.com/watch?v=ex36kK8YpQo)
 
-[<img alt="Modular synthesis explained" src="https://yt-embed.herokuapp.com/embed?v=cWslSTTkiFU" width=430px/>](https://www.youtube.com/watch?v=cWslSTTkiFU)
+|[![YouTUbe Video](http://img.youtube.com/vi/ex36kK8YpQo/0.jpg)](https://www.youtube.com/watch?v=ex36kK8YpQo)|[![YouTUbe Video](http://img.youtube.com/vi/cWslSTTkiFU/0.jpg)](https://www.youtube.com/watch?v=cWslSTTkiFU)|
+|:----------------------:|:-------------------------:|
+|**What is a modular synth?**|**Modular synthesis explained**|
+
+
+<!--[<img alt="What is a modular synth?" src="https://yt-embed.herokuapp.com/embed?v=ex36kK8YpQo" align="left" width=430px/>](https://www.youtube.com/watch?v=ex36kK8YpQo)
+
+[<img alt="Modular synthesis explained" src="https://yt-embed.herokuapp.com/embed?v=cWslSTTkiFU" width=430px/>](https://www.youtube.com/watch?v=cWslSTTkiFU)-->
 
 
 ## What is the purpose of this project?

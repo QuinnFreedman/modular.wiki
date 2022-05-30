@@ -1,14 +1,4 @@
-Although I've tried to keep the builds as simple as possible with low component counts, you will still need to buy a few different components for each module. Instead of listing what to buy, where to buy it, what other options are compatible, and why in the documentation for each module, I have condensed all that information here.
-
-## Power Adapters (Optional)
-
-Modules get their power from the eurorack power supply. This power comes in a ribbon cable with +12v, +5v, -12v, and ground on different wires. If you want, you can use some header pins to plug that power directly into your module and it should work.
-
-However, I recommend using an adapter: the [Power Brick form Otto's DIY](https://ottosdiy.com/powerbrick---hardware) ($6). This little adapter board breaks out the power connection while protecting your module and the rest of your rack. Basically, it makes it so that if you make a mistake (or if I made a mistake in my design), your rack won't get fried.
-
-Also, the Power Brick reduces noise from the power supply. I don't have any noise-reducing circuitry in my designs (like bypass capacitors) because I'm assuming that the power is coming from an Otto's Power Brick. Eventually, I'll probably incorporate that stuff into my designs in an optional way.
-
-Otto's also makes some protoboard which can be used as both faceplates and circuitboards. I don't use it personally but if you like the look you could build your modules in that.
+> Although I've tried to keep the builds as simple as possible with low component counts, you will still need to buy a few different components for each module. Instead of listing what to buy, where to buy it, what other options are compatible, and why in the documentation for each module, I have condensed all that information here.
 
 ## Arduinos / Microcontrollers
 
@@ -111,28 +101,30 @@ I have put some thought into which DACs/op-amps/etc are best and I might write a
 
 In almost every case, I have used large, "breadboard sized", though-hole parts that are easy to solder. But, in one case, I was not able to find a viable though-hole option. For audio quality DACs, you will need to get a surface-mount part. These parts are much smaller than the others and a bit harder to solder. If you are working on perfboard, you will need to get an adapter or "breakout" plate to solder it to that can, in turn, be slotted into the perfboard. Let me know if anyone finds a viable alternative.
 
-## Perfboard / PCBs
+## Circuit Boards
 
-For almost every module, you will need some substrate to solder the components into. I have tried to make both a PCB layout and a perfboard layout for each module.
+For almost every module, you will need some substrate to solder the components into. Modules can be printed as PCBs or made with perfboard.
 
 ### PCBs
 
-In a PCB, all the circuitry is printed on the board and you just need to solder the components in. You can upload a schematic file from this repository to any number of online PCB-printing services. [pcbway.com](https://www.pcbway.com/orderonline.aspx) is the cheapest option I have found so far. You can also etch them yourself if you're really ambitious.
+In a PCB, all the circuitry is printed on the board and you just need to solder the components in. You can upload a schematic file from this repository to any number of online PCB-printing services. [pcbway.com](https://www.pcbway.com/orderonline.aspx) is the cheapest option I have found so far ($5 for 5 boards). You can also etch them yourself if you're really ambitious.
 
-Using PCBs is a little more expensive (you might pay upwards of $20 for a print) but it is much less work and makes much cleaner modules than doing it by hand. Most websites seem to have special offers for first-time prints or very simple boards (which mine are) where you are basically only paying for shipping. Additionally, you usually get 5-10 boards for your $20-$30, so if you plan on making multiples or sharing with a friend it is a very good deal.
-
-I deliberately keep my PCBs to below 100mmx100mm when I can, which seems to be the cutoff for cheap printing for a lot of sights. For [pcbway](https://www.pcbway.com/orderonline.aspx) in particular, you can use all the default settings (just change the color) and get 5 boards for $5.
+Using PCBs is a little more expensive (you might pay upwards of $20 for a print) but it is much less work and makes much cleaner modules than doing it by hand. I deliberately keep all my PCBs under 100cm tall and without any special features, which qualifies you for a special flat rate from most websites, so you are basically only paying for shipping. Additionally, you usually get 5-10 boards for your $20-$30, so if you plan on making multiples or sharing with a friend it is a very good deal.
 
 ### Perfboard
 
-If you don't want to wait for boards to be printed or want to keep costs to a minimum, I also release perfboard schematics which allow you to build the circuit out of wires or a generic grid board. I use perfboard (i.e. pad-per-hole) as opposed to stripboard or other breadboard-layout protoboard because I found that, in order to make the modules as compact as possible, I ended up cutting more traces than I used. But, if you prefer stripboard and want to make a different (bigger) layout, it shouldn't be hard to do.
+If you are limited in time or budget, you can also make these designs of perfboard. Initially, I wanted to provide perfboard layouts alongside the PCB designs for each module, but those don't exist for every module. All modules should have **either** a fritzing perfboard layout or a KiCad circuit diagram, and I try to keep them simple enough that they should be able to be made on stripboard.
 
-Finding good perfboard of the right size has actually been much harder than I anticpated. Eurorack circuit boards can be up to about 4.5in tall, and I use all of that height for the circuit in some modules, while the width is different for every module. Ideally I would get very large sheet of perfboard that can be easily cut to size, but I haven't been able to find something like that. Let me know if anyone finds one.
-
-Also, perfboard can be surprisingly expensive. If I ever find a source that is a little cheaper and works well I will link to it here.
+Any perfboard or stripboard will do, although it shouldn't be more than about 4.5in tall in order to fit in a rack. [Otto's DIY](https://ottosdiy.com/ottos-diy-core) makes some protoboard specifically for eurorack which can be used as both faceplates and circuitboards, and can be stacked to allow for more circuit area.
 
 ## Faceplates
 
-You can make faceplates out of just about anything. I will add SVG stencils for the faceplates for each module. You could upload these to an aluminum cutting service, or use them as a stencil to drill and cut a plate out of aluminum, acrylic, wood, cardboard, or anything else you want. You could also 3d-print plastic faceplates from those designs. I don't use the faceplate as a ground in any of my modules so you can use something non-conductive if you want. (Although, I have heard some people say that potentiometers work better if their casing is grounded so feel free to do that if you want.)
+You can make faceplates out of just about anything. Each module has SVG stencils for faceplates in its folder. You can upload these to an aluminum cutting service, or use them as a stencil to drill and cut a plate out of aluminum, acrylic, wood, cardboard, or anything else you want. You could also 3d-print plastic faceplates from those designs. I don't use the faceplate as a ground in any of my modules so you can use something non-conductive if you want.
 
-If you want to hand-drill aluminum, these sheets seem pretty good: [K&S 0.0641" 4"x10"](https://www.amazon.com/gp/product/B004AFAZNS). Modules are exactly 5in high, so you can cut the 10-inch panels in half for 240hp worth of modules for <$20. (You'll need a saw or angle grinder)
+The easiest option to get nice-looking panels is probably to buy pre-cut blanks (like [these from Amplified Parts](https://www.amplifiedparts.com/products/panel-eurorack-blanks-reversible-black-aluminum-16mm) for <$5) and then hand-drill the holes and print out the faceplate design as some kind of sticker or transfer paper.
+
+If you want to cut your own panels from sheet aluminum, the standard dimensions are 128.5mm tall and 1.6mm thick. The width is measured in HP (horizontal pitch). 1HP = 0.2in. See [this page](https://doepfer.de/a100_man/a100m_e.htm) for more dimension specifications.
+
+## Power Adapters (Optional)
+
+My modules are designed to plug directly into a Eurorack power supply. I try to add some noise reduction circuitry, but I don't add any reverse-polarity or short-circuit protection.  If you want to include that, or if you are working on stripboard, I recommend the [Power Brick form Otto's DIY](https://ottosdiy.com/powerbrick---hardware) ($6). This little adapter board breaks out the power connection while protecting your module and the rest of your rack. 

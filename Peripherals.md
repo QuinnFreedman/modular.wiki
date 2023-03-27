@@ -17,8 +17,10 @@ If you want to buy a case, here are some ideas:
 
 ## Power Supplies
 
-Modules need power. Some cases come with power supplies built in while others require you to buy dedicated power modules. I personally use TipTop's Micro Zeus, which is an example of such a module. It's never let me down, but it does take up some precious rack space and the ribbon-style flying bus is a little messy.
-If you want to build your own power supply, it is possible. [Look Mum No Computer has a video](https://www.youtube.com/watch?v=4T6J-K8_yk4) explaining how to do it and it looks pretty easy. [Frequency Central](https://frequencycentral.co.uk/product/fc-power/) also has a relatively inexpensive kit. Proceed with caution, though, since the power supply is the one thing all your modules depend on. If you make a mistake building it you could risk frying all your expensive modules.
+Modules need power. Some cases come with power supplies builtin while others require you to buy dedicated power modules. 
+I personally use [Synthrotek's Case Power (Green)](https://www.synthrotek.com/products/modular-circuits/case-power/) for my larger case and this much cheaper [Frequency Central DIY kit](https://frequencycentral.co.uk/product/fc-power/) for my test bench. Both work excellently for me, but do a little research to find a power supply that meets your needs. Here is a much more in-depth guide from [Perfect Circuit](https://www.perfectcircuit.com/signal/eurorack-modular-power-basics).
+
+I don't give power consumption ratings for my modules. Maybe I will figure that out at some point. None of them should draw unusually much, though. I recommend getting a power supply that is suited to the approximate size of case you want to build plus a little head room.
 
 ## Power Cables
 
@@ -27,6 +29,12 @@ You will need to plug your modules into your power supply using ribbon cables li
 **Note: Make sure you orient your cables correctly! For Eurorack cables, the red wire (carrying 12v) always faces DOWN, and the bump on the connector always faces RIGHT when you plug it in (no matter which side you are plugging in).**
 
 [Here is a very detailed video outlining the whole process of making or salvaging ribbon cables](https://www.youtube.com/watch?v=tok3l28D55k) 
+
+## Patch Cables
+
+You will need a large collection of 3.5mm mono audio cables to patch your modules together. You can get a bundle from pretty much any synth seller and they are all of similar quality. The [Stackcables](https://tiptopaudio.com/stackcable/) from TipTop Audio are especially nice, but a bit pricey.
+
+If you have some spare "Aux" cables lying around, you might be able to use those as well. Standard audio cables are stereo rather than mono, so they might not fit correctly in a Eurorack socket. But, if you find some that work for you that is probably the cheapest option.
 
 ## Input / Output
 
@@ -39,7 +47,3 @@ Once you get the audio out of your case, if you want to digitally record it, you
 * I personally use the [Happy Nerding OUT](http://www.happynerding.com/category/out/) module. It's a very solid output module, but I'm not sure I can whole-heatedly recommend it unless you are 100% sure you will never want to put any audio into your synth or do some other I/O related task.
 * [Intellijel's Audio Interface](https://intellijel.com/shop/eurorack/audio-io/) offers line level audio both audio in and out, although it doesn't have a dedicated headphone output. Their [Outs](https://intellijel.com/shop/eurorack/outs/) module does have headphone out, but no input. They also sell a MIDI input module.
 * [Expert Sleeper's ES-9](https://www.expert-sleepers.co.uk/es9.html) is a pretty amazing interface for all kinds of things it gives you line level and headphone outs, as well as a digital USB out that can go directly to your computer. Additionally, you can send audio and cv in from your DAW via the same connection. The downside is that the module is very large and also costs at least double anything else on this list.
-
-## Cables
-
-Get some

@@ -92,6 +92,9 @@ I try to keep as much of the logic of the module inside the microcontroller as p
 Some chips that you will see in almost every build include:
 * [MCP4922](https://www.mouser.com/ProductDetail/Microchip-Technology/MCP4922-E-P?qs=0R2K%2FH4DmMMzbkgef7lO6A%3D%3D) - A dual-channel digital-to-analog converter (DAC)
 * [TL072](https://www.mouser.com/c/semiconductors/amplifier-ics/operational-amplifiers-op-amps/?q=tl072&mounting%20style=Through%20Hole)/[TL074](https://www.mouser.com/c/semiconductors/amplifier-ics/operational-amplifiers-op-amps/?q=tl074&mounting%20style=Through%20Hole) - double/quadruple op-amps used to add/multiply/divide voltage.
+* [MCP6002](https://www.mouser.com/c/semiconductors/amplifier-ics/operational-amplifiers-op-amps/?q=mcp6002&mounting%20style=Through%20Hole)/[MCP6004](https://www.mouser.com/c/semiconductors/amplifier-ics/operational-amplifiers-op-amps/?q=mcp6004&mounting%20style=Through%20Hole) - 5v op amps used to limit CV voltage before it goes into the Arduino
+
+IC chips usually have a part number (like `MCP6004`) and a specific skew (like `MCP6004-E/P`). Sometimes, the suffix describes the "package" i.e. the shape of the chip. Make sure to get "DIP" (aka "THT" or "Throughhole") package. These are the larger size that are easier to solder. If there are multiple skews for a single package, they usually are just minor quality differences like different heat tolerance or precision. The cheapest version available should be fine for all modules.
 
 
 <!--### Surface-Mount DACs
@@ -100,19 +103,8 @@ In almost every case, I have used large, "breadboard sized", though-hole parts t
 
 ## Circuit Boards
 
-For almost every module, you will need some substrate to solder the components into. Modules can be printed as PCBs or made with perfboard.
+For every module, you will need some substrate to solder the components into. Modules can be printed as PCBs or made with perfboard or stripboard. See the the [Assembly](https://github.com/QuinnFreedman/modular/wiki/Assembly#pcb) page for more.
 
-### PCBs
-
-In a PCB, all the circuitry is printed on the board and you just need to solder the components in. You can upload a schematic file from this repository to any number of online PCB-printing services. [pcbway.com](https://www.pcbway.com/orderonline.aspx) is the cheapest option I have found so far ($5 for 5 boards). You can also etch them yourself if you're really ambitious.
-
-Using PCBs is a little more expensive (you might pay upwards of $20 for a print) but it is much less work and makes much cleaner modules than doing it by hand. I deliberately keep all my PCBs under 100cm tall and without any special features, which qualifies you for a special flat rate from most websites, so you are basically only paying for shipping. Additionally, you usually get 5-10 boards for your $20-$30, so if you plan on making multiples or sharing with a friend it is a very good deal.
-
-### Perfboard
-
-If you are limited in time or budget, you can also make these designs of perfboard. Initially, I wanted to provide perfboard layouts alongside the PCB designs for each module, but those don't exist for every module. All modules should have **either** a fritzing perfboard layout or a KiCad circuit diagram, and I try to keep them simple enough that they should be able to be made on stripboard.
-
-Any perfboard or stripboard will do, although it shouldn't be more than about 4.5in tall in order to fit in a rack. [Otto's DIY](https://ottosdiy.com/ottos-diy-core) makes some protoboard specifically for eurorack which can be used as both faceplates and circuitboards, and can be stacked to allow for more circuit area.
 
 ## Faceplates
 
@@ -124,4 +116,4 @@ If you want to cut your own panels from sheet aluminum, the standard dimensions 
 
 ## Power Adapters (Optional)
 
-My modules are designed to plug directly into a Eurorack power supply. I try to add some noise reduction circuitry, but I don't add any reverse-polarity or short-circuit protection.  If you want to include that, or if you are working on stripboard, I recommend the [Power Brick form Otto's DIY](https://ottosdiy.com/powerbrick---hardware) ($6). This little adapter board breaks out the power connection while protecting your module and the rest of your rack. 
+My modules are designed to plug directly into a Eurorack power supply. I try to add some amount of noise reduction circuitry, but I don't add any reverse-polarity or short-circuit protection.  If you want to include that, or if you are working on stripboard, I recommend the [Power Brick form Otto's DIY](https://ottosdiy.com/powerbrick---hardware) ($6). This little adapter board breaks out the power connection while protecting your module and the rest of your rack. 

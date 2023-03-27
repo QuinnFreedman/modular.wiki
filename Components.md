@@ -2,23 +2,17 @@
 
 ## Arduinos / Microcontrollers
 
-> TLDR: use an Arduino Nano or Teensy 4 depending on the project
+> TLDR: use an Arduino Nano
 
 The heart of most of my modules is a tiny computer called a Microcontroller. Some people are snobby about not wanting digital components in their synthesizers, but the benefit for DIY is that most of the logic can be stored in code which can be installed with a single click instead of in a complicated circuit that you would have to re-construct by hand. You might be surprised by how many Eurorack modules are partially digital these days, anyway.
 
-I use [Arduinos](https://www.arduino.cc/) for these Microcontrollers because they are pretty cheap, easy to program and solder, and widely available with lots of good documentation. Arduino is a company that manufactures microcontrollers but it is also an open software and hardware standard that allows other companies to manufacture compatible boards. There are [a lot](https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems) of different boards that are **_mostly_** source-compatible but with some differences.
+I use [Arduinos](https://www.arduino.cc/) for these Microcontrollers because they are pretty cheap, easy to program and solder, and widely available with lots of good documentation. Specifically, I mostly use the [Arduino Nano v3](https://store.arduino.cc/usa/arduino-nano). 
 
-The code in this repository should be able to be deployed on any Arduino-compatible board. But, if you use a different board than me, the form factor and pin layout may be different. This might include which pins are attached to built-in hardware circuits (i.e. which ones can receive interrupts, perform serial and I2C communications, etc.) So which boards do I use?
+Arduino is a company that manufactures microcontrollers but it is also an open software and hardware standard that allows other companies to manufacture compatible boards. There are [a lot](https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems) of different boards that are **_mostly_** source-compatible but with some differences. The code in this repository should be able to be deployed on any Arduino-compatible board. But, if you use a different board than me, the form factor and pin layout may be different.
 
-### Arduino Nano
+You can buy a genuine Nano from Arduino [here](https://store.arduino.cc/usa/arduino-nano) for about $20. But, you can also get cheap clones of them by companies like Longruner ([here](https://www.amazon.com/gp/product/B01MSYWE6B/)) for as little as $3. These are the ones I use and they have worked great for me. The only hiccup is that some off-brand versions use a different USB chip (often WCH 340) and you will need to [install a driver](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all) for it to be able to talk to your computer. Also, you might need to pick the "Old Bootloader" option in the Arduino IDE when deploying.
 
-For anything that doesn't involve audio processing, I use an [Arduino Nano v3](https://store.arduino.cc/usa/arduino-nano). The Nano is very limited in its processing speed and memory but is otherwise great in pretty much every way (small, simple, cheap). You can buy a genuine Nano from Arduino [here](https://store.arduino.cc/usa/arduino-nano) for about $20. But, you can also get cheap clones of them by companies like Longruner ([here](https://www.amazon.com/gp/product/B01MSYWE6B/)) for as little as $3. These are the ones I use and they have worked great for me. The only hiccup is that some off-brand versions use a different USB chip (the WCH 340) and you will need to [install a driver](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all) for it to be able to talk to your computer. Also, you might need to pick the "Old Bootloader" option in the Arduino IDE when deploying.
-
-### Teensy 4.0
-
-For modules that need to do a lot of high-speed processing, I use the [Teensy 4.0](https://www.pjrc.com/store/teensy40.html). The teensy is a bit more expensive (again $20 but with no cheaper options) but it is blazingly fast (about 37x faster clock speed than the Arduino plus more bits, more memory, etc.). It's honestly probably overkill (there are lots of professional Eurorack modules running digital audio off of ARM M0's or M4's instead of the Teensy's powerful M7) but it's nice to not have to worry about it.
-
-To program it, you'll need to install the [Teensyduino add-on](https://www.pjrc.com/teensy/td_download.html) for Arduino IDE, but it's super easy and works fine.
+For audio-processing modules that need more processing power than what the Arduino Nano can provide, I plan to use the Teensy 4.0 or maybe the Raspberry Pi Pico. But for now all the modules work just fine with the Nano, which is probably the cheapest and easiest option.
 
 ## Generic Components 
 
@@ -36,9 +30,9 @@ For transistors, I use 2N3906-APCT-ND and 2N3904-APCT-ND because someone on the 
 
 ### Headers
 
-Male/female post headers allow you to connect stacked circuit boards to each other and to make removable sockets for Arduinos. Just buy a bunch and cut them down to size with wire cutters. E.g. from [here](https://www.amazon.com/gp/product/B01MQ48T2V).
+Male/female pin headers allow you to connect stacked circuit boards to each other and to make removable sockets for Arduinos. Just buy a bunch and cut them down to size with wire cutters. E.g. from [here](https://www.amazon.com/gp/product/B01MQ48T2V).
 
-2x8 male headders (or 2x5 if you have the right ribbon cables) let you connect to the eurorack power supply. You could make these out of two rows of basic male headders but I highly recommend you just buy some shrouded headers so no one accidentally plugs in your module upside down and fries everything. I don't build in any protection for that. You can get them e.g. form [here](https://www.amazon.com/uxcell-16-Pin-Straight-Shrouded-Connector/dp/B01N8XTFB5) (or anywhere).
+2x8 male headers (or 2x5 in some cases) let you connect to the eurorack power supply. You could make these out of two rows of basic male pin headers but I highly recommend you just buy some shrouded headers so no one accidentally plugs in your module upside down and fries everything. I don't build in any protection for that. You can get them e.g. form [here](https://www.amazon.com/uxcell-16-Pin-Straight-Shrouded-Connector/dp/B01N8XTFB5) (or anywhere).
 
 ## Buttons
 
@@ -95,11 +89,14 @@ When I use switches in my projects, I use the Taiway Sub-Mini SPDT's from [Love 
 
 I try to keep as much of the logic of the module inside the microcontroller as possible, but I still occasionally need to use other integrated circuit (IC) chips (e.g. DACs to create analog output, op-amps to boost signal, and external drivers when the Arduino doesn't have enough output pins). In these cases, I have listed exact part numbers in the description of the module. Websites like [digikey](https://www.digikey.com/) or [mouser](https://www.mouser.com/) should have the part. As long as the numbers match, you're good.
 
-I have put some thought into which DACs/op-amps/etc are best and I might write about my thoughts and some alternatives at some point, but for now just use the same parts I do unless you want to experiment.
+Some chips that you will see in almost every build include:
+* [MCP4922](https://www.mouser.com/ProductDetail/Microchip-Technology/MCP4922-E-P?qs=0R2K%2FH4DmMMzbkgef7lO6A%3D%3D) - A dual-channel digital-to-analog converter (DAC)
+* [TL072](https://www.mouser.com/c/semiconductors/amplifier-ics/operational-amplifiers-op-amps/?q=tl072&mounting%20style=Through%20Hole)/[TL074](https://www.mouser.com/c/semiconductors/amplifier-ics/operational-amplifiers-op-amps/?q=tl074&mounting%20style=Through%20Hole) - double/quadruple op-amps used to add/multiply/divide voltage.
 
-### Surface-Mount DACs
 
-In almost every case, I have used large, "breadboard sized", though-hole parts that are easy to solder. But, in one case, I was not able to find a viable though-hole option. For audio quality DACs, you will need to get a surface-mount part. These parts are much smaller than the others and a bit harder to solder. If you are working on perfboard, you will need to get an adapter or "breakout" plate to solder it to that can, in turn, be slotted into the perfboard. Let me know if anyone finds a viable alternative.
+<!--### Surface-Mount DACs
+
+In almost every case, I have used large, "breadboard sized", though-hole parts that are easy to solder. But, in one case, I was not able to find a viable though-hole option. For audio quality DACs, you will need to get a surface-mount part. These parts are much smaller than the others and a bit harder to solder. If you are working on perfboard, you will need to get an adapter or "breakout" plate to solder it to that can, in turn, be slotted into the perfboard. Let me know if anyone finds a viable alternative.-->
 
 ## Circuit Boards
 

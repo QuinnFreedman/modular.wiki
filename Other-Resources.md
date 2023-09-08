@@ -21,7 +21,7 @@ The Eurorack module design community is a pretty small niche, and even fewer peo
 
 ### Other resources
 * **[Otto's DIY](https://ottosdiy.com/)** makes the power adapters I use for development. They also have a few Arduino-based (and non-arduino) "recipes" although I haven't actually looked at them.
-* **[Electro Smith's Daisy project]** is a microcontroller board designed specifically for Eurorack. They sell a pre-built generic module for prototyping and a daughter board that can be used to make custom digital modules.
+* **[Electro Smith's Daisy project](https://www.electro-smith.com/daisy/)** is a microcontroller board designed specifically for Eurorack. They sell a pre-built generic module for prototyping and a daughter board that can be used to make custom digital modules.
 * **[DU-INO](http://detroitunderground.net/modular/du-ino/)** is a Detroit Underground module that can be controlled by an Arduino. I haven't played with one but for someone who wants to start making modules with an Arduino without any soldering, it might be a good place to start.
 * **[Cascadence](https://github.com/cctvfm/cascadence)** is an Arduino-compatible multi-function programmable Eurorack module. It is open source but discontinued and very poorly documented.
 * **[r/modular](https://www.reddit.com/r/modular/)** and **[r/synthdiy](https://www.reddit.com/r/synthdiy/)** for help with DIY assembly questions and other information. 

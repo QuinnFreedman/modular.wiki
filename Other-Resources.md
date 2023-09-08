@@ -4,6 +4,7 @@ The Eurorack module design community is a pretty small niche, and even fewer peo
 * **[Look Mum No Computer](https://www.youtube.com/lookmumnocomputer)**. Sam is a musician who makes almost all his own modules for his synthesizer. Many of the schematics for these modules are available on [his website](https://www.lookmumnocomputer.com/projects). His modules are **not** Eurorack (they are his own format which he calls Kosmo), but they are close enough that you could probably adapt them.
 * **[Moritz Klein](https://www.youtube.com/@MoritzKlein0)** is another great YouTube channel that takes you through the process of designing analog modules from scratch.
 * **[Aaron Lanterman](https://www.youtube.com/playlist?list=PLOunECWxELQS5bMdWo9VhmZtsCjhjYNcV)** teaches a class on Analog Circuits for Music Synthesis at Georgia Tech, and the lectures are all available online.
+* **[The Audio Phool](https://www.youtube.com/@TheAudioPhool)** has some videos on basic module design, including the use of a microcontroller.
 
 ### Analog module designs
 * **[Dintree](http://www.dintree.com/)** is a small collection of DIY schematics for simple, analog utility modules.

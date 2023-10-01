@@ -79,7 +79,7 @@ All Eurorack connections are mono (i.e. carry a single channel of data). You can
 
 Normally, a mono jack would only have two pins -- a signal and a ground. A switched jack has an additional pin that does nothing when a plug is inserted but is connected to the signal pin when the jack is empty. On an input jack, this is usually used to short the signal to ground to reduce static or noise when the plug is removed. It also allows for "normalled" or default connections. This is usually not necessary, but most mono jacks I could find actually are switched so my designs are assuming a 3-pin mono jack, even if the switch pin is never used.
 
-In terms of specific jacks, I see a lot of modules using the PJ301BM or PJ301CM, but the flat pins on those jacks mean they couldn't fit in a perfboard design. So, I use the THONKICONN (PJ301M-12). You can buy them from [Thonk](https://www.thonk.co.uk/shop/3-5mm-jacks/) or [Reverb](https://reverb.com/item/16036916-thonk-50-pack-3-5mm-jack-sockets-thonkiconn-with-knurled-nuts). They are a little pricier than other jacks, but just get a bag of 50 of them for $30 and then never worry about it again.
+In terms of specific jacks, I see a lot of modules using the PJ301BM or PJ301CM, but the flat pins on those jacks mean they couldn't fit in a perfboard design. So, I use the THONKICONN (PJ301M-12 or PJ398SM). You can buy them from [Thonk](https://www.thonk.co.uk/shop/3-5mm-jacks/) or [Reverb](https://reverb.com/item/16036916-thonk-50-pack-3-5mm-jack-sockets-thonkiconn-with-knurled-nuts). They are a little pricier than other jacks, but just get a bag of 50 of them for $30 and then never worry about it again.
 
 ## Switches
 
